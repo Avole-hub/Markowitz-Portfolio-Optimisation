@@ -1,6 +1,6 @@
 # Markowitz Portfolio Optimisation under Long-Only Constraints: Evidence from the S&P 500 and ETFs over 30 Years
 
-Updated the 30th december 2026
+Last updated on 30 December 2026
 
 [Bachelor’s thesis (PDF)](paper/Koyuncu_2026_Bachelor_Thesis.pdf)
 
