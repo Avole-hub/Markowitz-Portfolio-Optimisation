@@ -68,7 +68,7 @@ separately. The code and data are not yet included.
 
 ## Authors
 
-**Avole Koyuncu** · Bachelor’s thesis in Economics, University of Neuchâtel
+**Avole Koyuncu**, Bachelor’s thesis in Economics, University of Neuchâtel
 
 I wrote this thesis under the supervision of Professor Michael Hasler.
 
